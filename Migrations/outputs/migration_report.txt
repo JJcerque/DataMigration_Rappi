@@ -1,0 +1,18 @@
+=== VALIDATION REPORT ===
+
+Transacciones con desbalance:
+ transaction_id  total_debit  total_credit
+              5        150.0         100.0
+
+Resumen de cuentas:
+           account_name  final_balance
+    Accounts Receivable       502200.0
+                   Cash       331110.0
+           Rent Expense       318320.0
+      Utilities Expense       239498.0
+Office Supplies Expense       231932.5
+       Prepaid Expenses      -231867.5
+      Utilities Payable      -239678.0
+           Accrued Rent      -318155.0
+       Accounts Payable      -330940.0
+          Sales Revenue      -502370.0
