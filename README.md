@@ -78,6 +78,17 @@ El proceso genera un archivo de reporte en:
 
 ~/airflow/migration_reports/migration_report.txt
 
+
+### Resumen de cuentas
+
+| transaction_date | account_number | account_name       | debit_amount | credit_amount | final_balance |
+|------------------|----------------|--------------------|---------------|----------------|----------------|
+| 2024-01-05       | 102            | Accounts Payable   | 0.0           | 7520.0         | -330940.0      |
+| 2024-01-08       | 102            | Accounts Payable   | 0.0           | 8810.0         | -330940.0      |
+| 2024-01-15       | 102            | Accounts Payable   | 0.0           | 100.0          | -330940.0      |
+| 2024-01-25       | 102            | Accounts Payable   | 0.0           | 215.0          | -330940.0      |
+
+
 ### Autor
 
 Juan Cerquera
